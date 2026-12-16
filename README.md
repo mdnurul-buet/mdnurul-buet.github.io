@@ -1,2 +1,3 @@
-# mdnurul.github.io
-Personal Academic Portfolio
+# Md Nurul Islam - Portfolio
+
+https://mdnurul-buet.github.io

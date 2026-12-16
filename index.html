@@ -1,119 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MD NURUL ISLAM | Mechanical Engineer</title>
-  <link rel="stylesheet" href="css/styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Md Nurul Islam</title>
+<meta name="claude:search" content="Academic portfolio website of Md Nurul Islam, a mechanical engineer working on materials simulation and battery research. It shows research, publications, projects, education, skills and contact links, with photos and a chart from a published paper.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* layout: intro + portrait, then single column of sections with a side label */
+:root{--bg:#f4f6f6;--card:#fff;--ink:#17262a;--mute:#56696d;--line:#d3dcdd;--tin:#3f5f63;--copper:#a9591a;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f191b;--card:#172427;--ink:#e7eeee;--mute:#9db0b3;--line:#2b3d41;--tin:#9cc3c7;--copper:#e59a57;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f191b;--card:#172427;--ink:#e7eeee;--mute:#9db0b3;--line:#2b3d41;--tin:#9cc3c7;--copper:#e59a57;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+a{color:var(--copper);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+img{max-width:100%;display:block;border-radius:6px}.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+p{margin:.4em 0}ul{margin:.4em 0;padding-left:1.1em}.m{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-
-  <header>
-    <nav class="navbar">
-      <div class="nav-links">
-        <a href="#">Home</a>
-        <a href="#qualifications">Qualifications</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="cv/Nurul.pdf" target="_blank">CV</a>
-      </div>
-    </nav>
-  </header>
-
-  <main class="hero-wrapper">
-    <div class="hero-left">
-      <img src="images/dp.jpg" alt="MD Nurul Islam" class="profile-pic" />
-      <h1>MD NURUL ISLAM</h1>
-      <p class="subtitle">Prospective MSc/PhD Student – Fall 2026</p>
-      <div class="social-icons">
-        <a href="mailto:mdnurul.buet@gmail.com"><i class="fas fa-envelope"></i></a>
-        <a href="https://github.com/mdnurul-buet" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="https://linkedin.com/in/mdnurul-buet" target="_blank"><i class="fab fa-linkedin"></i></a>
-        <a href="cv/Nurul.pdf" target="_blank"><i class="fas fa-file"></i></a>
-      </div>
-    </div>
-
-    <div class="hero-right">
-      <p>I am a recent Mechanical Engineering graduate from BUET, passionate about computational simulation, molecular dynamics, and thermal-fluid systems. I have worked on a number of projects involving SolidWorks, MATLAB, Python, and simulation software like LAMMPS and ANSYS.</p>
-      <p>Currently, I'm seeking graduate opportunities for Fall 2026 focusing on <strong>Heat Transfer</strong>, <strong>Computational Mechanics</strong>, <strong>Nanomaterials</strong>, and <strong>Molecular Dynamics Simulation</strong>.</p>
-    </div>
-  </main>
-
-  <section id="qualifications">
-    <h2>Qualifications</h2>
-    <p><strong>B.Sc. in Mechanical Engineering</strong><br>
-    Bangladesh University of Engineering and Technology (BUET) — March 2025<br>
-    CGPA: 3.58 / 4.00</p>
-    <p><strong>Relevant Courses:</strong> Mechanics of Solids, Structure of Materials, Composite Materials, Thermodynamics, Heat Transfer, Power Plant Engineering, Machine Design, Refrigeration & Air Conditioning</p>
-    <p><strong>Languages:</strong> Bengali (Native), English (Fluent – Academic & Technical)</p>
-  </section>
-
-  <section id="research">
-    <h2>Undergraduate Thesis</h2>
-    <p><strong>Title:</strong> Improvement of Isothermal Aging Effect on Lead-Free Solders at the Nanoscale</p>
-    <p><strong>Supervisor:</strong> Dr. Mohammad Motalab</p>
-    <ul>
-      <li>Studied mechanical behavior degradation in SAC305 solder alloy under isothermal aging using molecular dynamics.</li>
-      <li>Explored Zn doping (0.25%–1%) and atomic cluster variations to identify optimum resistance to aging effects.</li>
-      <li>Best performance observed at 0.75% Zn doping, maintaining higher UTS and energy absorption post-aging.</li>
-      <li>Tools: LAMMPS, Atomsk, Ovito, TecPlot, MATLAB, Python</li>
-    </ul>
-  </section>
-
-  <section id="projects">
-    <h2>Academic Projects</h2>
-
-    <article>
-      <h3>Design and Fabrication of Plate and Shell Heat Exchanger</h3>
-      <ul>
-        <li>3D modeled in SolidWorks, simulated thermal performance using MATLAB.</li>
-        <li>Collaborated on prototype fabrication and presentation for ME 310.</li>
-      </ul>
-    </article>
-
-    <article>
-      <h3>Agricultural Spray Drone – UAV System</h3>
-      <ul>
-        <li>Led integration of a drone-based sprayer using KK2.1.5 controller, A2212 motors, and F450 frame.</li>
-        <li>Handled flight calibration and system stabilization for precision agriculture.</li>
-      </ul>
-    </article>
-  </section>
-
-  <section id="experience">
-    <h2>Industrial Experience</h2>
-
-    <article>
-      <h3>Industrial Trainee – Mechanical (Utility)</h3>
-      <p>Akij Food & Beverage Ltd. | Dhamrai, Dhaka — Mar–Apr 2024</p>
-      <ul>
-        <li>Hands-on exposure to compressors, chillers, boilers, and WTP systems during 14-day industrial attachment.</li>
-        <li>Learned plant utility layouts, safety protocols, and energy-saving initiatives.</li>
-      </ul>
-    </article>
-
-    <article>
-      <h3>Factory Visit: Elite Hitech Industries Ltd.</h3>
-      <p>Cumilla, Bangladesh — June 2023</p>
-      <ul>
-        <li>Observed AC component production, mold casting, and QA processes.</li>
-        <li>Gained insights into integrated mechanical-electrical manufacturing pipelines.</li>
-      </ul>
-    </article>
-  </section>
-
-  <section id="skills">
-    <h2>Technical Skills</h2>
-    <ul>
-      <li><strong>Simulation:</strong> LAMMPS, Ovito, TecPlot</li>
-      <li><strong>CAD:</strong> SolidWorks, AutoCAD</li>
-      <li><strong>Programming:</strong> MATLAB, Python</li>
-      <li><strong>Productivity:</strong> MS Word, PowerPoint, Excel</li>
-    </ul>
-  </section>
-
+<style>
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding:16px 0;border-bottom:1px solid var(--line)}nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding:44px 0}
+.hero h1{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:800;letter-spacing:-.02em}
+.role{font-size:1.2rem;color:var(--tin);font-weight:600;margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.links a{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 16px;text-decoration:none;font-weight:600}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:28px 0;gap:24px}}
+</style>
+<div class="wrap">
+<nav><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<div>
+<h1>Md Nurul Islam</h1>
+<p class="role">Mechanical engineer working on materials simulation and battery systems</p>
+<p>I am joining the University of Dayton as an MS student and Graduate Research Assistant, with classes starting January 12, 2027. I completed my BSc in Mechanical Engineering at BUET, where I used molecular dynamics to study how lead-free solders change with aging.</p>
+<div class="links"><a href="mailto:mdnurul.buet@gmail.com">Email</a><a href="https://www.linkedin.com/in/mdnurul-buet/">LinkedIn</a><a href="cv/Nurul_CV.pdf">CV</a><a href="https://orcid.org/0009-0007-4676-3141">ORCID</a><a href="https://www.researchgate.net/profile/Md-Nurul-Islam-19">ResearchGate</a></div>
+</div>
+<img src="img/portrait.jpg" alt="Md Nurul Islam in a navy suit in front of the ME building at BUET">
+</header>
+<style>
+section{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:40px 0;border-top:1px solid var(--line)}
+section>h2{font-size:1.4rem;color:var(--tin)}section>div{min-width:0}
+.item{margin-bottom:26px}.item h3{font-size:1.15rem}.item:last-child{margin-bottom:0}
+@media(max-width:700px){section{grid-template-columns:1fr;gap:14px;padding:30px 0}}
+</style>
+<section id="research"><h2>Research</h2><div>
+<p><b>Interests:</b> battery materials, molecular dynamics, thermo-mechanical behavior of alloys, computational modeling in mechanical design, nanomaterials, heat transfer and energy systems.</p><br>
+<div class="item"><h3>Batteries for electrified cargo drones</h3><p class="m">University of Dayton, with Dr. Abdullah Al Amin · current, remote</p><p>Writing a critical review on the trade-off between energy density and rate performance in high-energy-density battery systems.</p></div>
+<div class="item"><h3>Graduate Research Assistant</h3><p class="m">BUET, with Prof. Mohammad Motalab · July 2025 to July 2026</p><ul><li>Molecular dynamics simulations of solder alloys under aging and thermal effects</li><li>Simulation design, data analysis, visualization and manuscript preparation</li><li>Mentoring undergraduate thesis students</li></ul></div>
+<div class="item"><h3>Undergraduate thesis</h3><p class="m">Improvement of Isothermal Aging Effect on Lead-Free Solders at the Nanoscale</p><p>Studied how Zn doping and atomic clustering affect stress–strain response and structure, using LAMMPS, Python, MATLAB, TecPlot, OVITO and Atomsk.</p></div>
+</div></section>
+<style>
+.fig{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;margin:14px 0}.fig img{margin:0 auto}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;margin:14px 0}.chart svg{width:100%;height:auto;font:13px 'Source Sans 3',sans-serif;fill:var(--ink)}
+figcaption,.cap{font-size:.9rem;color:var(--mute)}figure{margin:0}
+</style>
+<section id="publications"><h2>Publications</h2><div>
+<div class="item"><h3>Analysis of mechanical properties in lead-free solders subjected to flash aging</h3>
+<p><b>Md Nurul Islam</b>, R. A. Shijan, M. Motalab, M. R. A. Rafi. <i>Materials Advances</i>, 2026. <a href="https://doi.org/10.1039/D5MA01436K">doi.org/10.1039/D5MA01436K</a> · <a href="https://www.researchgate.net/publication/400133945_Analysis_of_mechanical_properties_in_lead-free_solders_subjected_to_flash_aging">ResearchGate</a></p><p>Simulations of SAC305 solder showed that 0.75% Zn doping gave the most stable mechanical behavior under flash aging.</p>
+<figure class="chart"><p><b>Rise in tensile strength after 5 ns of aging</b><br><span class="cap">Lower is more stable</span></p>
+<svg viewBox="0 0 340 220" role="img" aria-label="Rise in ultimate tensile strength: 0% Zn 5.6%, 0.25% 6.5%, 0.5% 4.6%, 0.75% 3.5%, 1% 4.5%">
+<g style="fill:var(--tin)"><rect x="18" y="66" width="44" height="124"/><rect x="83" y="46" width="44" height="144"/><rect x="148" y="88" width="44" height="102"/><rect x="278" y="92" width="44" height="98"/></g><rect x="213" y="112" width="44" height="78" style="fill:var(--copper)"/>
+<g text-anchor="middle"><text x="40" y="60">5.6%</text><text x="105" y="40">6.5%</text><text x="170" y="82">4.6%</text><text x="235" y="106" font-weight="600">3.5%</text><text x="300" y="86">4.5%</text><text x="40" y="208">0</text><text x="105" y="208">0.25</text><text x="170" y="208">0.5</text><text x="235" y="208">0.75</text><text x="300" y="208">1% Zn</text></g>
+<path d="M8 190H332" style="stroke:var(--line)"/></svg></figure>
+<figure class="fig"><img src="img/model.jpg" alt="Atomic model of beta-tin, 288.69 by 72.17 by 72.55 angstroms, loaded along its length"></figure>
+<p class="cap">Simulation model from the paper. © 2026 The Authors, <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a>.</p></div>
+<div class="item"><h3>Hydraulic and thermal analysis of plate and shell heat exchanger through experimental and numerical investigations</h3><p>R. A. Shijan, <b>Md Nurul Islam</b>, A. K. Saha. Presented at the 6th International Mechanical Engineering Conference &amp; 18th Annual Paper Meet, November 2025. <a href="https://www.researchgate.net/publication/400049085_Hydraulic_and_Thermal_Analysis_of_Plate_and_Shell_Heat_Exchanger_through_Experimental_and_Numerical_Investigations">ResearchGate</a></p><ul><li>12 plates gave the best balance of heat transfer and pressure drop</li><li>Heat transfer gains level off beyond a plate-side velocity of 0.13 to 0.17 m/s</li><li>COMSOL results were within 2.6 to 4.4% of the prototype experiment</li></ul><div class="pics"><figure class="w"><img src="img/hx-plates.jpg" alt="Pressure drop, temperature drop and heat transfer coefficient against number of plates"><figcaption>Pressure drop, temperature drop and heat transfer coefficient against number of plates</figcaption></figure><figure class="w"><img src="img/hx-velocity.jpg" alt="The same three measures against plate-side flow velocity, 12 plates"><figcaption>The same three measures against plate-side flow velocity, 12 plates</figcaption></figure></div></div>
+</div></section>
+<style>.pics{display:grid;gap:10px;margin-top:12px}.pics img{width:100%}.pics.two{grid-template-columns:1fr 1fr;align-items:start}.pics img.tall{max-width:300px}.pics figure.w img{background:#fff;border:1px solid var(--line)}@media(max-width:500px){.pics.two{grid-template-columns:1fr}}</style>
+<section id="projects"><h2>Projects</h2><div>
+<div class="item"><h3>Agricultural spray drone</h3><p class="m">December 2022 to March 2023</p><p>Led a team of four to design and build a UAV spraying system, and solved ESC failure and calibration problems.</p><ul><li>F450 frame, KK 2.1.5 flight controller, A2212 2700 KV brushless motors, 40 A ESCs, 8045 propellers and FlySky FS-i6 radio</li><li>Replaced burnt 30 A ESCs with 40 A units, a damaged battery cell, and an APM controller that could not be calibrated without GPS</li></ul><p class="cap">Built for the Electro-Mechanical System Design and Practice course.</p><div class="pics two"><img src="img/drone.jpg" alt="The quadcopter spray drone resting on grass"><img src="img/spray.jpg" alt="The drone spraying water over a flower bed"></div></div>
+<div class="item"><h3>Plate and shell heat exchanger</h3><p class="m">July to September 2023</p><p>Designed in SolidWorks, fabricated with a team and tested with temperature measurements.</p><ul><li>Plate and shell layout with separate hot and cold water paths</li><li>Built with laser cutting and welding, closely matching the simulation</li></ul><div class="pics"><img class="tall" src="img/hx.jpg" alt="The fabricated plate and shell heat exchanger with its inlet and outlet pipes"></div><div class="pics two"><figure><img src="img/hx-cad.jpg" alt="SolidWorks model of the heat exchanger"><figcaption>SolidWorks model</figcaption></figure><figure class="w"><img src="img/hx-flow.jpg" alt="Cutaway flow simulation showing hot and cold fluid paths between the plates"><figcaption>Flow simulation: hot (red) and cold (blue) streams</figcaption></figure></div></div>
+<div class="item"><h3>Bicycle stress and load analysis</h3><p class="m">July to September 2023</p><p>Team analysis of a bicycle’s bearings, chain drive, saddle spring, crank arm, rims, suspension rod and handle.</p><ul><li>Hand calculations for loads, fatigue, contact stress and rotating-rim stress</li><li>Ansys analysis of an aluminum 6061-T6 crank arm: minimum safety factor 1.16 (hand estimate 1.5)</li><li>Peak alternating stress of 41.67 MPa, with a fatigue life of 1e9 cycles</li></ul><div class="pics"><figure class="chart"><p><b>Free body diagram of the loaded bicycle</b></p><svg viewBox="0 0 360 312" role="img" aria-label="Beam from rear axle A to front axle B, 1100 mm. Loads down: passenger 735.75 N at A, rider 784.8 N at 300 mm, bicycle 178.5 N at 550 mm. Reactions up: F1 1395.8 N at A, F2 303.3 N at B."><g style="stroke:var(--mute);stroke-width:2;fill:none;opacity:.3"><circle cx="40" cy="150" r="38"/><circle cx="320" cy="150" r="38"/><path d="M40 150L108 108H262L170 172H40M108 108L170 172M100 96h24M108 96v12M262 108L320 150M262 108l-6-22h18"/></g><rect x="40" y="147" width="280" height="6" style="fill:var(--ink)"/><path d="M40 58V138" style="stroke:var(--copper);stroke-width:3"/><path d="M40 146l-6 -11h12z" style="fill:var(--copper)"/><path d="M116.4 42V138" style="stroke:var(--copper);stroke-width:3"/><path d="M116.4 146l-6 -11h12z" style="fill:var(--copper)"/><path d="M180 84V138" style="stroke:var(--copper);stroke-width:3"/><path d="M180 146l-6 -11h12z" style="fill:var(--copper)"/><text x="6" y="34" text-anchor="start">Passenger</text><text x="6" y="50" text-anchor="start" font-weight="600">735.75 N</text><text x="116.4" y="18" text-anchor="middle">Rider</text><text x="116.4" y="34" text-anchor="middle" font-weight="600">784.8 N</text><text x="188" y="60" text-anchor="start">Bicycle</text><text x="188" y="76" text-anchor="start" font-weight="600">178.5 N</text><path d="M40 206V162" style="stroke:var(--tin);stroke-width:3"/><path d="M40 154l-6 11h12z" style="fill:var(--tin)"/><path d="M320 206V162" style="stroke:var(--tin);stroke-width:3"/><path d="M320 154l-6 11h12z" style="fill:var(--tin)"/><text x="6" y="222" text-anchor="start">F₁ rear</text><text x="6" y="238" text-anchor="start" font-weight="600">1395.8 N</text><text x="354" y="222" text-anchor="end">F₂ front</text><text x="354" y="238" text-anchor="end" font-weight="600">303.3 N</text><text x="40" y="138" text-anchor="end" dx="-6" font-weight="600">A</text><text x="326" y="138" font-weight="600">B</text><path d="M40 258H116.4M40 253v10M116.4 253v10" style="stroke:var(--mute);fill:none"/><text x="78.2" y="254" text-anchor="middle" font-size="11">300 mm</text><path d="M40 278H180M40 273v10M180 273v10" style="stroke:var(--mute);fill:none"/><text x="110.0" y="274" text-anchor="middle" font-size="11">550 mm</text><path d="M40 300H320M40 295v10M320 295v10" style="stroke:var(--mute);fill:none"/><text x="180.0" y="296" text-anchor="middle" font-size="11">1100 mm</text></svg><figcaption>Moments: F₁ × 1100 = 735.75 × 1100 + 784.8 × 800 + 178.5 × 550<br>F₂ × 1100 = 784.8 × 300 + 178.5 × 550</figcaption></figure><figure class="w"><img src="img/crank-sf.jpg" alt="Crank arm safety factor"><figcaption>Crank arm safety factor</figcaption></figure><figure class="w"><img src="img/crank-stress.jpg" alt="Crank arm maximum alternating stress"><figcaption>Crank arm maximum alternating stress</figcaption></figure></div></div>
+<div class="item"><h3>Rocker-bogie mechanism</h3><p class="m">June to August 2022</p><p>Designed the key components and full assembly in SolidWorks, then simulated its motion over obstacles on a virtual track.</p><ul><li>Six-wheel rocker-bogie layout with geared wheel motors</li><li>Custom parts and fasteners modeled and assembled in SolidWorks</li></ul><div class="pics two"><figure class="w"><img src="img/rover.jpg" alt="Six-wheeled rocker-bogie rover on a virtual track with three raised obstacles"><figcaption>Rover on the test track</figcaption></figure><figure class="w"><img src="img/motor.jpg" alt="Rendered wheel motor assembly with mounting bracket"><figcaption>Wheel motor assembly</figcaption></figure></div></div>
+</div></section>
+<section id="education"><h2>Education</h2><div>
+<div class="item"><h3>MS student, University of Dayton</h3><p class="m">Mechanical and Aerospace Engineering · classes start January 2027</p></div>
+<div class="item"><h3>BSc in Mechanical Engineering, BUET</h3><p class="m">February 2020 to March 2025</p><ul><li>Dean’s List in the final term</li><li>Research Expense Fund for the final year thesis</li></ul></div>
+<div class="item"><h3>Higher Secondary Certificate</h3><p class="m">Cumilla Victoria Government College</p></div>
+</div></section>
+<section><h2>Skills and training</h2><div>
+<p><b>Simulation:</b> LAMMPS, OVITO, Atomsk</p><p><b>Programming:</b> Python, MATLAB</p><p><b>CAD and tools:</b> SolidWorks, AutoCAD, TecPlot, Microsoft Office</p>
+<p><b>Industrial training:</b> Akij Food and Beverage Ltd., utility section (March to April 2024). Studied compressors, boilers, chiller and water treatment plants, power generation, nitrogen generation, air handling and bottle moulding.</p><p><b>Industrial visit:</b> Elite Hitech Industries Ltd. (June 2023)</p>
+</div></section>
+<style>.c{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center}@media(max-width:600px){.c{grid-template-columns:1fr}.c img{max-width:240px}}</style>
+<section id="contact"><h2>Contact</h2><div class="c"><img src="img/casual.jpg" alt="Md Nurul Islam in a maroon hoodie on a balcony with colored glass work"><div><p>I am happy to talk about materials simulation and battery research.</p><p><a href="mailto:mdnurul.buet@gmail.com">mdnurul.buet@gmail.com</a></p><p class="m">Dhaka, Bangladesh</p></div></div></section>
+</div>
 </body>
 </html>
